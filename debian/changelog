@@ -1,3 +1,10 @@
+gst-plugins-good1.0 (1.18.4-2+radxadeb11u1) unstable; urgency=medium
+
+  [ Jiali Chen ]
+  * debian/patches/0001-gst-support-vin.patch
+
+ -- Jiali Chen <chenjiali@radxa.com>  Fri, 22 Aug 2025 10:56:02 +0800
+
 gst-plugins-good1.0 (1.18.4-2) unstable; urgency=medium
 
   * Upload to unstable:
