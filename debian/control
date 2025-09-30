@@ -4,9 +4,10 @@ Priority: optional
 Maintainer: Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>
 Uploaders: Sebastian Dröge <slomo@debian.org>,
            Sjoerd Simons <sjoerd@debian.org>
-Build-Depends: debhelper,
-               debhelper-compat (= 13),
+Build-Depends: debhelper (>=12~),
+               dh-exec,
                dpkg-dev (>= 1.15.1),
+               devscripts,
                meson (>= 0.48),
                pkg-config (>= 0.11.0),
                xvfb,
@@ -50,7 +51,9 @@ Build-Depends: debhelper,
                libavc1394-dev [linux-any],
                libv4l-dev [linux-any],
                libgudev-1.0-dev (>= 147) [linux-any],
-               nasm (>= 2.13) [any-amd64]
+               lintian,
+               nasm (>= 2.13) [any-amd64],
+               pandoc
 Standards-Version: 4.5.0
 Vcs-Git: https://salsa.debian.org/gstreamer-team/gst-plugins-good1.0.git
 Vcs-Browser: https://salsa.debian.org/gstreamer-team/gst-plugins-good1.0/
