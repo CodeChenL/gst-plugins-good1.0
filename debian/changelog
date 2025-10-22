@@ -1,3 +1,10 @@
+gst-plugins-good1.0 (1.18.4-2+radxadeb11u2) unstable; urgency=medium
+
+  * fix: add 0002-gst-support-merge.patch
+  * fix: update patch series
+
+ -- Jiali Chen <vscode@3b69ace3e097>  Wed, 22 Oct 2025 06:34:22 +0000
+
 gst-plugins-good1.0 (1.18.4-2+radxadeb11u1) unstable; urgency=medium
 
   [ Jiali Chen ]
