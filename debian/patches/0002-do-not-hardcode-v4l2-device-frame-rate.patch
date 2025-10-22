@@ -1,0 +1,15 @@
+diff --git a/sys/v4l2/v4l2_calls.c b/sys/v4l2/v4l2_calls.c
+index 58eb0c5d..7c2b1963 100644
+--- a/sys/v4l2/v4l2_calls.c
++++ b/sys/v4l2/v4l2_calls.c
+@@ -590,8 +590,8 @@ gst_v4l2_open (GstV4l2Object * v4l2object, GstV4l2Error * error)
+ 
+   memset (&parms, 0x00, sizeof (struct v4l2_streamparm));
+   parms.type = V4L2_BUF_TYPE_VIDEO_CAPTURE_MPLANE;
+-  parms.parm.capture.timeperframe.numerator = 1;
+-  parms.parm.capture.timeperframe.denominator = 30;
++  // parms.parm.capture.timeperframe.numerator = 1;
++  // parms.parm.capture.timeperframe.denominator = 30;
+   parms.parm.capture.capturemode = V4L2_MODE_VIDEO;
+   parms.parm.capture.reserved[0] = 0;
+   parms.parm.capture.reserved[1] = 0;

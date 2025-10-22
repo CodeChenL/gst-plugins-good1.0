@@ -1,2 +1,3 @@
-0001-gst-support-vin.patch
-0002-gst-support-merge.patch
+0001-gst-good-support-vin.patch
+0002-do-not-hardcode-v4l2-device-frame-rate.patch
+0003-default-enabled-AWISP-and-largemode.patch
